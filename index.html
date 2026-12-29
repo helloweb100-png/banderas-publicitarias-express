@@ -151,18 +151,22 @@ setTimeout(function(){document.documentElement.classList.remove('is-loading');},
   </div>
 
   <div class="scene" id="scene" data-hin style="--d:.3s">
-    <div class="layer sky" data-depth=".1"></div>
-    <div class="layer clouds" data-depth=".25" aria-hidden="true"><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
-    <div class="layer ground" data-depth=".3" aria-hidden="true"><span></span></div>
-    <div class="layer row" id="flagRow" data-depth=".6" data-scale="1" aria-hidden="true">
-      <div class="pf pf--barber" style="--h:74%;--wd:-.4s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth"><span class="pf-text">BARBER</span></div><i class="pf-base"></i></div></div>
-      <div class="pf pf--carnitas" style="--h:92%;--wd:-1.6s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth"><span class="pf-text">CARNITAS</span></div><i class="pf-base"></i></div></div>
-      <div class="pf pf--floreria" style="--h:100%;--wd:-2.4s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth"><span class="pf-text">FLORERÍA</span></div><i class="pf-base"></i></div></div>
-      <div class="pf pf--gorditas" style="--h:86%;--wd:-.9s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth"><span class="pf-text">GORDITAS</span></div><i class="pf-base"></i></div></div>
-      <div class="pf pf--mariscos" style="--h:70%;--wd:-3s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth"><span class="pf-text">MARISCOS</span></div><i class="pf-base"></i></div></div>
-    </div>
-    <canvas id="wind" aria-hidden="true"></canvas>
-    <div class="ruler" aria-hidden="true"><div class="ruler-ticks"></div><span class="ruler-mark"></span><b style="bottom:calc(100% - 14px)">300</b><b style="bottom:66%">200</b><b style="bottom:33%">100</b><b style="bottom:0">0 CM</b></div>
+    <!-- Banderas reales del catálogo: cada una es un recorte de assets/img/catalogo-banderas.webp -->
+    <svg class="scene-foto" viewBox="0 0 850 620" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Cinco banderas publicitarias del catálogo: Barbería, Abierto, Pollos Asados, Llantera y Jugos y Licuados">
+      <defs>
+        <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE0FF"/><stop offset="1" stop-color="#F4F8FF"/></linearGradient>
+        <linearGradient id="heroGround" gradientUnits="userSpaceOnUse" x1="0" y1="548" x2="0" y2="640"><stop offset="0" stop-color="#8A93B4"/><stop offset="1" stop-color="#4A5272"/></linearGradient>
+        <clipPath id="heroPluma"><path d="M151 0V483Q151 491 143 492L9 512Q0 513 0 504V112C0 46 60 4 151 0Z"/></clipPath>
+      </defs>
+      <rect x="-900" y="-1600" width="2650" height="2150" fill="url(#heroSky)"/>
+      <rect x="-900" y="548" width="2650" height="600" fill="url(#heroGround)"/>
+      <path d="M-20 606H870" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-dasharray="46 40"/>
+      <g transform="translate(20 104) scale(.9)"><ellipse cx="0" cy="540" rx="26" ry="7" fill="#111"/><g clip-path="url(#heroPluma)"><svg width="156" height="520" viewBox="44 866 156 520"><image href="assets/img/catalogo-banderas.webp" width="966" height="1498"/></svg></g><path d="M0 540V112C0 46 60 4 151 0" fill="none" stroke="#10163A" stroke-width="6" stroke-linecap="round"/></g>
+      <g transform="translate(174 50)"><ellipse cx="0" cy="540" rx="26" ry="7" fill="#111"/><g clip-path="url(#heroPluma)"><svg width="156" height="520" viewBox="227 866 156 520"><image href="assets/img/catalogo-banderas.webp" width="966" height="1498"/></svg></g><path d="M0 540V112C0 46 60 4 151 0" fill="none" stroke="#10163A" stroke-width="6" stroke-linecap="round"/></g>
+      <g transform="translate(344 7) scale(1.08)"><ellipse cx="0" cy="540" rx="26" ry="7" fill="#111"/><g clip-path="url(#heroPluma)"><svg width="156" height="520" viewBox="404 867 156 520"><image href="assets/img/catalogo-banderas.webp" width="966" height="1498"/></svg></g><path d="M0 540V112C0 46 60 4 151 0" fill="none" stroke="#10163A" stroke-width="6" stroke-linecap="round"/></g>
+      <g transform="translate(527 61) scale(.98)"><ellipse cx="0" cy="540" rx="26" ry="7" fill="#111"/><g clip-path="url(#heroPluma)"><svg width="156" height="520" viewBox="581 866 156 520"><image href="assets/img/catalogo-banderas.webp" width="966" height="1498"/></svg></g><path d="M0 540V112C0 46 60 4 151 0" fill="none" stroke="#10163A" stroke-width="6" stroke-linecap="round"/></g>
+      <g transform="translate(694 104) scale(.9)"><ellipse cx="0" cy="540" rx="26" ry="7" fill="#111"/><g clip-path="url(#heroPluma)"><svg width="156" height="520" viewBox="760 865 156 520"><image href="assets/img/catalogo-banderas.webp" width="966" height="1498"/></svg></g><path d="M0 540V112C0 46 60 4 151 0" fill="none" stroke="#10163A" stroke-width="6" stroke-linecap="round"/></g>
+    </svg>
     <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Sello: entrega inmediata, 3 m por 90 cm, excelente calidad">
       <defs><path id="sealPath" d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0"/></defs>
       <circle cx="100" cy="100" r="96" fill="#0B1F6B"/>
@@ -228,17 +232,17 @@ setTimeout(function(){document.documentElement.classList.remove('is-loading');},
       <div class="bi bi-a" data-reveal style="--d:.0s"><article class="card card-a" data-tilt>
         <span class="mono tag-s">Calidad</span>
         <h3>Excelente calidad</h3>
-        <p>Colores intensos, tela que ondea con cualquier brisa y acabados cuidados, hechos para estar en la calle.</p>
+        <p>¡Tela en poliéster con microperforado para evitar la resistencia al viento, sublimada por ambos lados con calidad premium!</p>
         <div class="big-flag" aria-hidden="true"><div class="pf pf--tu" style="--wd:-.5s"><div class="pf-wave"><i class="pf-pole"></i><div class="pf-cloth stitched"><span class="pf-text">EXPRESS</span></div><i class="pf-base"></i></div></div></div>
       </article></div>
       <div class="bi bi-b" data-reveal style="--d:.06s"><article class="card card-photo" data-tilt>
         <img src="assets/img/009-foto.jpg" alt="Caja con banderas publicitarias de barber shop y carnicería, empacadas y listas para llevar" width="1200" height="900" loading="lazy" style="object-position:60% 40%">
         <div class="veil"></div><div class="speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="card-txt"><span class="mono tag-s tag-y">Disponibilidad</span><h3>Entrega inmediata</h3><p>Eliges hoy, te la llevas hoy. Aquí ya están empacadas y listas.</p></div>
+        <div class="card-txt"><span class="mono tag-s tag-y">Disponibilidad</span><h3>Entrega inmediata</h3><p>¡Si contamos con el stock, te hacemos la entrega inmediata, ya sea solo tela o completa!</p></div>
       </article></div>
       <div class="bi bi-c" data-reveal style="--d:.12s"><article class="card card-c" data-tilt>
         <div class="conic" aria-hidden="true"></div><i class="pulse p1" aria-hidden="true"></i><i class="pulse p2" aria-hidden="true"></i>
-        <div class="card-txt"><span class="mono tag-s tag-y">Presencia</span><h3>Gran impacto visual</h3><p>Colores que frenan la mirada de quien va pasando.</p></div>
+        <div class="card-txt"><span class="mono tag-s tag-y">Presencia</span><h3>Gran impacto visual</h3><p>¡Sublimado de alta calidad por ambos lados que identifican rápido tu giro de negocio!</p></div>
       </article></div>
       <div class="bi bi-d" data-reveal style="--d:.18s"><article class="card card-d" data-tilt>
         <span class="mono tag-s">La medida</span>

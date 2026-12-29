@@ -219,6 +219,7 @@ h3{font-family:var(--f-d);font-style:italic;font-weight:800;font-stretch:108%;fo
 
 .scene{position:relative;container-type:inline-size;height:56svh;min-height:380px;width:min(100% - 24px,720px);margin-inline:auto;border-radius:28px;overflow:hidden;z-index:2;box-shadow:0 30px 60px -30px rgba(11,31,107,.5)}
 .layer{position:absolute;inset:0;will-change:transform}
+.scene-foto{position:absolute;inset:0;width:100%;height:100%}
 .sky{background:linear-gradient(180deg,#BFE0FF 0%,#F4F8FF 100%)}
 .cloud{position:absolute;display:block;width:140px;height:42px;background:#fff;border-radius:60px;filter:drop-shadow(0 6px 10px rgba(47,140,230,.2));left:-200px;animation:cloudX 60s linear infinite}
 .cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
@@ -318,6 +319,7 @@ h3{font-family:var(--f-d);font-style:italic;font-weight:800;font-stretch:108%;fo
 .card-photo .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,18,63,.1) 20%,rgba(7,18,63,.88))}
 .card-txt{position:relative;z-index:2;padding:28px;display:flex;flex-direction:column;gap:10px;color:#fff}
 .card-txt p{color:rgba(255,255,255,.88)}
+.card-photo .card-txt h3,.card-photo .card-txt p{text-shadow:0 1px 10px rgba(7,18,63,.95),0 0 3px rgba(7,18,63,.8)}
 .card-e{min-height:340px}
 .kb{animation:kb 20s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.18)}}
