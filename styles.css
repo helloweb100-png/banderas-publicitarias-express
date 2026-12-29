@@ -127,12 +127,15 @@ h3{font-family:var(--f-d);font-style:italic;font-weight:800;font-stretch:108%;fo
 .menu-open .burger span{background:var(--navy)}
 .menu-open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}
 .menu-open .burger span:nth-child(2){top:23px;transform:rotate(-45deg)}
+.menu-open .hdr{z-index:260;background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.menu-open .hdr .logo{visibility:hidden}
 .menu{position:fixed;inset:0;z-index:250;background:var(--deep);display:flex;flex-direction:column;justify-content:center;gap:34px;padding:90px 28px 40px;visibility:hidden;clip-path:inset(0 0 100% 0);transition:clip-path .6s var(--ease-io),visibility 0s .6s}
 .menu-open .menu{visibility:visible;clip-path:inset(0);transition:clip-path .6s var(--ease-io),visibility 0s}
 .menu nav{display:flex;flex-direction:column;gap:6px}
 .menu nav a{font-family:var(--f-d);font-style:italic;font-weight:900;font-stretch:112%;font-size:clamp(2rem,10vw,3.4rem);line-height:1.1;color:#fff;text-decoration:none;opacity:0;transform:translateY(34px);transition:opacity .5s,transform .6s var(--ease),color .2s}
 .menu-open .menu nav a{opacity:1;transform:none;transition-delay:calc(.25s + var(--i)*.07s)}
 .menu nav a:hover{color:var(--yellow)}
+.menu nav a small{display:block;max-width:22em;margin:4px 0 8px;font-family:var(--f-t);font-style:normal;font-weight:700;font-stretch:100%;font-size:1rem;line-height:1.4;color:var(--yellow)}
 .menu-cta{align-self:flex-start}
 .menu-open{overflow:hidden}
 
@@ -374,6 +377,7 @@ h3{font-family:var(--f-d);font-style:italic;font-weight:800;font-stretch:108%;fo
 .cat-intro-txt{position:relative;padding:26px;background:linear-gradient(0deg,rgba(7,18,63,.92),transparent);width:100%;display:flex;flex-direction:column;gap:10px}
 .cat-intro h2{color:#fff;font-size:clamp(1.8rem,7vw,3rem)}
 .cat-intro h2 em{color:var(--yellow)}
+.cat-intro .btn{align-self:flex-start;margin-top:6px}
 .cat-card{border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:0 20px 40px -26px rgba(11,31,107,.4);padding:18px 18px 22px;display:flex;flex-direction:column;gap:6px;min-height:440px}
 .cat-art{height:330px;border-radius:20px;background:var(--tint,#EEF);display:flex;align-items:flex-end;justify-content:center;padding:18px 0 0;position:relative;overflow:hidden}
 .cat-art .pf{margin-bottom:0}
